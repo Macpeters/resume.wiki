@@ -1,5 +1,6 @@
 # Performance Optimization
 
+* [42 Performance Optimization Tips for RoR](https://www.mskog.com/posts/42-performance-tips-for-ruby-on-rails/)
 * [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/)
 
 ## Most Effective Optimizations
