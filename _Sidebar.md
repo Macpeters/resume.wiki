@@ -18,3 +18,6 @@
 ## Database
 * [PostGreSQL](https://github.com/Macpeters/resume/wiki/PostGresQL)
 * [SQL](https://github.com/Macpeters/resume/wiki/SQL)
+
+## Misc
+* [Games](https://github.com/Macpeters/resume/wiki/Games)
