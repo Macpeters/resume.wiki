@@ -22,3 +22,11 @@
 * [RSPEC Best Practices](http://www.methodsandtools.com/tools/rspecbestpractices.php)
 * [Top 7 Rspec Best Practices](https://kpumuk.info/ruby-on-rails/my-top-7-rspec-best-practices/)
 * [TestProf (factory therapy)](https://evilmartians.com/chronicles/testprof-2-factory-therapy-for-your-ruby-tests-rspec-minitest)
+
+## Gems/Tools
+* Code Metrics: Lines of code statistics
+* Churn: get metrics on which code gets edited the most
+* Flay: Analyzes code for structural similarities/patterns
+* Flog: Reports the most tortured code in an easy to read report
+* Reek: Code smell detector
+* Roodi: Looks for design issues in code
