@@ -1,5 +1,6 @@
 # Performance Optimization
 
+* [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/)
 
 ## Most Effective Optimizations
 * active record queries.  Don't need the whole object?  Just select the part you want.  Need several relational objects?  Select them all at once, instead of doing separate queries. 
