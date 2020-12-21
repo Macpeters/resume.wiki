@@ -100,15 +100,21 @@ ex. User.joins(:addresses).where("addresses.country = ?", "Poland").preload(:add
 ## Using Scopes
  
 #### Bad, Time.now would be always the time when the class was loaded. You might not even spot the bug in development because classes are  automatically reloaded for you after changes.
+```ruby
 scope :from_the_past, where("happens_at <= ?", Time.now)
- 
+``` 
+
 #### OK
+```ruby
 scope :from_the_past, -> { where("happens_at <= ?", Time.now) }
+```
  
 #### OK
+```ruby
 def self.from_the_past
   where("happens_at <= ?", Time.now)
 end
+```
 
 ## Benchmarking 
 When in doubt of which method is more performance, use these methods to benchmark the options against each other.  Scale matters.
