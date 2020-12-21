@@ -8,3 +8,4 @@
 * [Rails Models Cheatsheet](https://devhints.io/rails-models)
 * [Ruby Exceptions](http://rubylearning.com/satishtalim/ruby_exceptions.html)
 * [Ruby Refactoring Cheatsheet](http://ghendry.net/refactor.html)
+* [JumpstartLab Tutorials](http://tutorials.jumpstartlab.com/)
