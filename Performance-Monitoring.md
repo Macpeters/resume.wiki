@@ -1,7 +1,10 @@
 # Performance Optimization
 
 * [42 Performance Optimization Tips for RoR](https://www.mskog.com/posts/42-performance-tips-for-ruby-on-rails/)
+* [Compressor.io (Optimize JPGs and PNGs)](https://compressor.io/)
+* [PagerDuty: Growing a Rails App - How we made deploy fast again](https://www.pagerduty.com/blog/growing-a-rails-application-how-we-made-deploy-fast-again/)
 * [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/)
+
 
 ## Most Effective Optimizations
 * active record queries.  Don't need the whole object?  Just select the part you want.  Need several relational objects?  Select them all at once, instead of doing separate queries. 
