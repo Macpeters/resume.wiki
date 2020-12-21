@@ -30,3 +30,4 @@
 * Flog: Reports the most tortured code in an easy to read report
 * Reek: Code smell detector
 * Roodi: Looks for design issues in code
+* [Tools for Rails Optimization and Cleanup](https://infinum.com/the-capsized-eight/top-8-tools-for-ruby-on-rails-code-optimization-and-cleanup)
