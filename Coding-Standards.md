@@ -7,6 +7,7 @@
 * [VueJS Style Guide](https://vuejs.org/v2/style-guide/)
 * [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html)
 * [Airbnb Sass/CSS Style Guide](https://github.com/InfoTech/css)
+* [Rails Best Practices Gem](https://github.com/flyerhzm/rails_best_practices)
 
 ## Linters
 * [Rubocop](https://github.com/rubocop-hq/rubocop)
