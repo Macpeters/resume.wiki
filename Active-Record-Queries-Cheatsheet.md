@@ -99,7 +99,8 @@ ex. User.joins(:addresses).where("addresses.country = ?", "Poland").preload(:add
 
 ## Using Scopes
  
-#### Bad, Time.now would be always the time when the class was loaded. You might not even spot the bug in development because classes are  automatically reloaded for you after changes.
+#### Bad
+Time.now would be always the time when the class was loaded. You might not even spot the bug in development because classes are  automatically reloaded for you after changes.
 ```ruby
 scope :from_the_past, where("happens_at <= ?", Time.now)
 ``` 
@@ -152,7 +153,8 @@ User.find_by(id: 123).pluck(:email_address) (pluck is more efficient at scale)
 ## Existentials 
 Prefer exists? or any?  (they are the same)
  
-#### Bad (fetches the whole object)
+#### Bad 
+(fetches the whole object)
 ```ruby
 User.find_by(id: 123).present?
 ```
