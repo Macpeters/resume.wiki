@@ -1,5 +1,13 @@
 # Quick References / Notes for General Dev Stuff
 
+## Educational Sites
+* [Flexbox Froggy](http://flexboxfroggy.com/)
+* [FreeCodeCamp](https://www.freecodecamp.org/challenges/use-responsive-design-with-bootstrap-fluid-containers)
+* [Improve Coding Skills with Fun Game](https://dev.to/pluralsight/improve-your-coding-skills-with-this-fun-game-245f)
+* [PluralSight](http://tutorials.pluralsight.com/)
+* [Train Web Dev Skills with Online Games](https://dev.to/paco_ita/train-your-javascript-skills-with-online-games-289m)
+* [Typing Practice for Programmers](http://www.speedcoder.net/lessons/ruby/1/)
+
 ## Dev Blogs
 * [29 Must Read Programming Books](https://dev.to/bosepchuk/29-must-read-programming-books-2n45?utm_source=hootsuite&utm_medium=&utm_term=&utm_content=&utm_campaign=)
 * [40 Blogs Every Software Dev Should Be Reading](http://www.securityinnovationeurope.com/blog/40-blogs-every-software-developer-should-be-reading)
