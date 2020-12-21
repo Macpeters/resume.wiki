@@ -1,8 +1,5 @@
 # Performance Optimization
 
-See [Performance Monitoring Per Application](https://info-tech.atlassian.net/wiki/spaces/TPS/pages/593657867/Performance+Monitoring+and+Code+Optimization) for information on which apps are using which gems for performance and code optimization.  Please keep updated.
-
-Some notes on [Performance](https://info-tech.atlassian.net/wiki/spaces/TPS/pages/1120862287/Performance) around partials, active record queries, eager loading, and benchmarking.
 
 ## Most Effective Optimizations
 * active record queries.  Don't need the whole object?  Just select the part you want.  Need several relational objects?  Select them all at once, instead of doing separate queries.  [Performance](https://info-tech.atlassian.net/wiki/spaces/TPS/pages/1120862287/Performance) has some tips.
@@ -30,3 +27,11 @@ This is an optional add to the mini-rack-profiler gem.  ``` ?pp=flamegraph ``` w
 #### Memory_Profiler
 
 Another optional add to mini-rack-profiler.  ``` ?pp=profile-memory  ```  tells us where in code different memory is being allocated
+
+## More Gems/Tools
+* Bullet: Checks for query optimizations 
+* lol_dba: rake tasks that scan your application models and displays a list of columns that probably should be indexed
+* Metric Fu: A fist full of code metrics
+* Ruby Prof: Code profiler - faster, more options than standard ruby profiler
+* Skylight: Smart profiler that follows through an action to find the pain points.  
+* Stack Prof:  A sampling call-stack profiler for Rub
