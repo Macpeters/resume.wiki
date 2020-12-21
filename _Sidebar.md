@@ -3,7 +3,7 @@
 ## General
 * [Code Environment](https://github.com/Macpeters/resume/wiki/Code-Environment)
 * [Coding Standards](https://github.com/Macpeters/resume/wiki/Coding-Standards)
-* [Web Security](https://github.com/Macpeters/resume/wiki/Web-Security)
+* [InfoSec](https://github.com/Macpeters/resume/wiki/Web-Security)
 
 ## Front End
 * [CSS SCSS](https://github.com/Macpeters/resume/wiki/CSS-SCSS)
