@@ -3,3 +3,52 @@
 # Installing Rails
 * [Install Ruby on MacOS](https://github.com/monfresh/install-ruby-on-macos)
 * [3 VS Code Extensions for Rails](https://dev.to/vvo/the-three-extensions-you-need-for-rails-in-vs-code-5h7j)
+
+
+## Config
+
+ZSHRC
+```
+alias be='bundle exec'
+```
+
+Gitconfig
+```
+[alias]
+    st = status -sb
+    ci = commit
+    co = checkout
+    br = branch
+    cp = cherry-pick
+    cps = cherry-pick -s
+    today = diff @{yesterday}.. --stat
+    meh = commit --amend
+    wdiff = diff --word-diff=color
+    wshow = show --word-diff=color
+    lasttag = describe --tags --abbrev=0
+    branches = branch -vv
+    autotrack = "!x() { b=`git symbolic-ref -q --short HEAD` && git branch -u \"origin/$b\" || echo \"error: not a branch\"; }; x"
+    slog = log --pretty=format:"%C(auto,yellow)%h%C(auto)%d\\ %C(auto,reset)%s\\ \\ [%C(auto,blue)%cn%C(auto,reset),\\ %C(auto,cyan)%ar%C(auto,reset)]"
+    glog = log --graph --pretty=format:"%C(auto,yellow)%h%C(auto)%d\\ %C(auto,reset)%s\\ \\ [%C(auto,blue)%cn%C(auto,reset),\\ %C(auto,cyan)%ar%C(auto,reset)]"
+    gflog = log -p --cc --graph --decorate
+    wtf = log --pretty=format:"%C(auto,yellow)%h%C(auto)%d%C(auto,reset)\\ by\\ %C(auto,blue)%cn%C(auto,reset),\\ %C(auto,cyan)%ar%C(auto,reset)%n\\ %s%n" --stat
+    unci = reset HEAD^
+    uncommit = reset HEAD^
+    ls = ls-files
+    rup = !git remote update `git rev-parse --symbolic-full-name HEAD@{u}|cut -d/ -f3`
+    in = !git wtf HEAD..HEAD@{u}
+    out = !git wtf HEAD@{u}..HEAD
+    killbranches = !git branch | grep -v '\\bmaster\\b' | xargs git branch -d 2> /dev/null
+    sync = !git pull && git push
+    comerge = "!x() { target=`git symbolic-ref HEAD`; git co $1; git merge $target; }; x"
+    ours = "!f() { git checkout --ours -- $@ && git add -- $@; }; f"
+    theirs = "!f() { git checkout --theirs -- $@ && git add -- $@; }; f"
+    assume = update-index --assume-unchanged
+    unassume = update-index --no-assume-unchanged
+    unassumeall = "!git assumed | xargs git update-index --no-assume-unchanged"
+    assumed = "!git ls-files -v | grep ^h | cut -c 3-"
+    authors = shortlog -sn
+    serve = daemon --verbose --export-all --base-path=.git --reuseaddr --strict-paths .git/
+    serveall = daemon --verbose --export-all --base-path=. --reuseaddr .
+    addpr = "!f() { git fetch origin pull/$1/head:pr/$1; }; f"
+```
