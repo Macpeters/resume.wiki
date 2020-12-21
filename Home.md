@@ -3,6 +3,7 @@
 ## Tips
 * [Brave Browser](https://brave.com/?fbclid=IwAR3oVJBFHrPUTVF2rCDKiW6CJRkD4BLgEoRFN6isvZyF_ILSfx_tPDDo95o)
 * [DevHints - TLDR For Dev Documentation](https://devhints.io/)
+* [the Missing Semester of your CS Education](https://missing.csail.mit.edu/)
 * [Terminal Tips](https://apple.stackexchange.com/questions/136928/using-alt-cmd-right-left-arrow-in-iterm)
 * [Useful Resources for Programmers](https://dev.to/sahilrajput/useful-websites-for-programmers-36k?utm_source=digest_mailer&utm_medium=email&utm_campaign=digest_email)
 
