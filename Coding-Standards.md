@@ -3,7 +3,6 @@
 ## Style Guides
 * [Ruby Style Guide](https://github.com/rubocop-hq/ruby-style-guide)
 * [Rails Style Guide](https://github.com/rubocop-hq/rails-style-guide)
-* [Better Specs](https://www.betterspecs.org/)
 * [Airbnb Javascript Style Guide](https://github.com/airbnb/javascript)
 * [VueJS Style Guide](https://vuejs.org/v2/style-guide/)
 * [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html)
@@ -16,3 +15,8 @@
 ## Git Hooks
 * [Overcommit](https://github.com/sds/overcommit)
 
+## Testing
+* [Better Specs](https://www.betterspecs.org/)
+* [RSPEC Best Practices](http://www.methodsandtools.com/tools/rspecbestpractices.php)
+* [Top 7 Rspec Best Practices](https://kpumuk.info/ruby-on-rails/my-top-7-rspec-best-practices/)
+* [TestProf (factory therapy)](https://evilmartians.com/chronicles/testprof-2-factory-therapy-for-your-ruby-tests-rspec-minitest)
