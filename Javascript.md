@@ -6,3 +6,4 @@
 * [Definitive Javascript for Interviews](https://medium.freecodecamp.org/the-definitive-javascript-handbook-for-a-developer-interview-44ffc6aeb54e)
 * [Fun and Tricky JS Examples](https://github.com/denysdovhan/wtfjs)
 * [Nodeschool](https://nodeschool.io/#workshoppers)
+* [TorontoJS Twitch](https://www.twitch.tv/torontojs)
