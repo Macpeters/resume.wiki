@@ -8,6 +8,7 @@
 * [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html)
 * [Airbnb Sass/CSS Style Guide](https://github.com/InfoTech/css)
 * [Rails Best Practices Gem](https://github.com/flyerhzm/rails_best_practices)
+* [Rails Database Best Practices](http://blog.carbonfive.com/2016/11/16/rails-database-best-practices/)
 
 ## Linters
 * [Rubocop](https://github.com/rubocop-hq/rubocop)
