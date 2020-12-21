@@ -13,6 +13,7 @@
 
 ## Back End
 * [Performance Monitoring](https://github.com/Macpeters/resume/wiki/Performance-Monitoring)
+* [Ruby/Rails](https://github.com/Macpeters/resume/wiki/Ruby-Rails)
 
 ## Database
 * [PostGreSQL](https://github.com/Macpeters/resume/wiki/PostGresQL)
