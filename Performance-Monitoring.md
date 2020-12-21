@@ -2,7 +2,7 @@
 
 
 ## Most Effective Optimizations
-* active record queries.  Don't need the whole object?  Just select the part you want.  Need several relational objects?  Select them all at once, instead of doing separate queries.  [Performance](https://info-tech.atlassian.net/wiki/spaces/TPS/pages/1120862287/Performance) has some tips.
+* active record queries.  Don't need the whole object?  Just select the part you want.  Need several relational objects?  Select them all at once, instead of doing separate queries. 
 * never use exceptions as flow control.  They are up to 32x slower.
 
 ## Tools
