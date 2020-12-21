@@ -1,6 +1,7 @@
 # Performance Optimization
 
 * [42 Performance Optimization Tips for RoR](https://www.mskog.com/posts/42-performance-tips-for-ruby-on-rails/)
+* [the Best Way to Lazy Load Images for Maximum Performance](https://dev.to/prototyp/best-way-to-lazy-load-images-for-maximum-performance-27o1)
 * [Compressor.io (Optimize JPGs and PNGs)](https://compressor.io/)
 * [PagerDuty: Growing a Rails App - How we made deploy fast again](https://www.pagerduty.com/blog/growing-a-rails-application-how-we-made-deploy-fast-again/)
 * [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/)
