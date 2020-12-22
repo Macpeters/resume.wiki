@@ -1,5 +1,7 @@
 # Index
 
+[Home](https://github.com/Macpeters/resume/wiki)
+
 ## General
 * [Code Environment](https://github.com/Macpeters/resume/wiki/Code-Environment)
 * [Coding Standards](https://github.com/Macpeters/resume/wiki/Coding-Standards)
