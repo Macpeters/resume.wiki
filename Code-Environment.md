@@ -12,6 +12,9 @@ ZSHRC
 alias be='bundle exec'
 ```
 
+## Themes
+* [Dracula](https://draculatheme.com/)
+
 ## Gitconfig
 
 ### pull up the config
