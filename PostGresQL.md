@@ -40,18 +40,6 @@ pg_dump # for database backups
 pg_restore # for database restores
 ```
 
-The [dotfiles project](https://github.com/InfoTech/dotfiles/blob/master/plugins/postgres/postgres.plugin.zsh) contains a helper script to restore database dumps locally.
-Example:
-```bash
-pg_restore_db -f [path/to/dump] -d [target_db_name]
-```
-You will have to import each database separately.  You can get the backup .dump files from the AWSBackupsDevs folder 
-```bash
-pg_restore_db -f /Users/username/Desktop/kestrel.dump -d kestrel_development
-pg_restore_db -f /Users/username/Desktop/kestrel_warehouse.dump -d kestrel_warehouse_development
-```
-
-
 ### Applications
 
 Install some recommended client applications:
