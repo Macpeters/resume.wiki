@@ -52,3 +52,11 @@ Gitconfig
     serveall = daemon --verbose --export-all --base-path=. --reuseaddr .
     addpr = "!f() { git fetch origin pull/$1/head:pr/$1; }; f"
 ```
+
+## Bundler Version
+
+```bash
+gem uninstall bundler
+gem install bundler --version '1.17'
+bundle _1.17_ install
+```
