@@ -23,3 +23,4 @@
 
 ## Misc
 * [Games](https://github.com/Macpeters/resume/wiki/Games)
+* [Employment and Job Hunting](https://github.com/Macpeters/resume/wiki/Employment-and-Job-Hunting)
