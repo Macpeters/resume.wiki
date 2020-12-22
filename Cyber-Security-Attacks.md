@@ -1,5 +1,18 @@
 # Infosec Attacks
 
+## Attack Types
+1. Injection
+2. Broken Authentication
+3. Sensitive Data Exposure
+4. XML External Entities (XXE)
+5. Broken Access Control
+6. Security Misconfiguration
+7. Cross Site Scripting (XSS)
+8. Insecure Deserialization
+9. Using Components with Known Vulnerabilities
+10. Insufficient Logging and Monitoring
+
+
 ## A1 - Injection
 Injection such as sql, noSql, OS, LDAP, occur when untrusted data is sent to an interpreter as part of a command or query.  It can trick the interpreter into performing unintended commands, or allow access to sensitive information
 
