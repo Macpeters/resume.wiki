@@ -12,7 +12,19 @@ ZSHRC
 alias be='bundle exec'
 ```
 
-Gitconfig
+## Gitconfig
+
+### pull up the config
+```bash
+git config --global --edit
+```
+
+### Add an alias
+```bash
+git config --global alias.co checkout
+```
+
+### Some Aliases shown in .gitconfig
 ```
 [alias]
     st = status -sb
