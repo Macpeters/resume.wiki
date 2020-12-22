@@ -8,7 +8,7 @@
 
 
 ## Most Effective Optimizations
-* active record queries.  Don't need the whole object?  Just select the part you want.  Need several relational objects?  Select them all at once, instead of doing separate queries. 
+* [Active Record Queries]([Active Record Queries Cheatsheet](https://github.com/Macpeters/resume/wiki/Active-Record-Queries-Cheatsheet)):  Don't need the whole object?  Just select the part you want.  Need several relational objects?  Select them all at once, instead of doing separate queries. 
 * never use exceptions as flow control.  They are up to 32x slower.
 
 ## Tools
