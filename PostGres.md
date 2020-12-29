@@ -20,6 +20,9 @@ pg_start
 createdb `whoami`
 ## test postgres - should return a version
 psql
+
+## Now bundle should work
+bundle
 ```
 
 For more info [Installing Postgres Via Brew](https://gist.github.com/ibraheem4/ce5ccd3e4d7a65589ce84f2a3b7c23a3)
