@@ -75,3 +75,28 @@ gem uninstall bundler
 gem install bundler --version '1.17'
 bundle _1.17_ install
 ```
+
+## Troubleshooting
+
+```bash
+Webpacker configuration file not found /Users/.../appname/config/webpacker.yml. Please run rails webpacker:install Error: No such file or directory @ rb_sysopen - /Users/maryannepeters/code/clockout/config/webpacker.yml
+```
+
+Webpacker is the default javascript compiler for Rails 6.  
+1. Install yarn
+
+```bash
+brew install yarn
+```
+2. Setup PATH
+```bash
+echo 'export PATH="/usr/local/opt/icu4c/bin:$PATH"' >> ~/.zshrc
+```
+3. Setup Webpacker
+```bash
+rails webpacker:install
+```
+4. Ensure yarn packages are up to date
+```bash
+yarn install --check-files
+```
