@@ -5,6 +5,10 @@
 * [3 VS Code Extensions for Rails](https://dev.to/vvo/the-three-extensions-you-need-for-rails-in-vs-code-5h7j)
 
 
+## Database
+* Mysql
+* [Postgres (necessary for Heroku)](https://github.com/Macpeters/resume/wiki/PostGres)
+
 ## Config
 
 ZSHRC
