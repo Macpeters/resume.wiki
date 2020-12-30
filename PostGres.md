@@ -1,4 +1,4 @@
-Postgres
+# Postgres
 
 Heroku doesn't support sqlite3, so we have to install pg instead, if we want to deploy to heroku
 
