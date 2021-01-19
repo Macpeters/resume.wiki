@@ -2,6 +2,17 @@
 
 # Installing Rails
 * [Install Ruby on MacOS](https://github.com/monfresh/install-ruby-on-macos)
+
+PATH should contain rbenv, and it should be the last setting in ~/.bash_profile.  [More Info](https://stackoverflow.com/questions/10940736/rbenv-not-changing-ruby-version)
+`$ env | grep PATH`
+
+Add rbenv to PATH
+`export PATH="$HOME/.rbenv/bin:$PATH" `
+`eval "$(rbenv init -)" `
+
+
+
+
 * [3 VS Code Extensions for Rails](https://dev.to/vvo/the-three-extensions-you-need-for-rails-in-vs-code-5h7j)
 
 
