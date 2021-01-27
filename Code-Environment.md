@@ -1,5 +1,18 @@
 # Code Environment
 
+# Shell
+
+* [iTerm2](https://iterm2.com/)
+* [Oh-my-zsh](https://ohmyz.sh/)
+* [Dracula Theme](https://draculatheme.com/)
+* [3 VS Code Extensions for Rails](https://dev.to/vvo/the-three-extensions-you-need-for-rails-in-vs-code-5h7j)
+
+
+# Databases
+* Mysql
+* [Postgres (necessary for Heroku)](https://github.com/Macpeters/resume/wiki/PostGres)
+
+
 # Installing Rails
 * [Install Ruby on MacOS](https://github.com/monfresh/install-ruby-on-macos)
 
@@ -15,13 +28,6 @@ Add rbenv to PATH
 
 
 
-* [3 VS Code Extensions for Rails](https://dev.to/vvo/the-three-extensions-you-need-for-rails-in-vs-code-5h7j)
-
-
-## Database
-* Mysql
-* [Postgres (necessary for Heroku)](https://github.com/Macpeters/resume/wiki/PostGres)
-
 ## Config
 
 ZSHRC
@@ -29,8 +35,6 @@ ZSHRC
 alias be='bundle exec'
 ```
 
-## Themes
-* [Dracula](https://draculatheme.com/)
 
 ## Gitconfig
 
