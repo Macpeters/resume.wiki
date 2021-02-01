@@ -16,7 +16,26 @@
 # Installing Rails
 * [Install Ruby on MacOS](https://github.com/monfresh/install-ruby-on-macos)
 
-## Path/Rbenv
+## [Homebrew](https://docs.brew.sh/Installation)
+
+```bash
+$ brew install rbenv
+$ RUBY_CONFIGURE_OPTS="--with-openssl-dir=$(brew --prefix openssl)" rbenv install 2.6.6 # uses brew's openssl
+# go grab a coffee, these commands might take a while (~10 minutes or more)
+
+# modify bash to use rbenv ruby over system default
+$ echo 'export RBENV_VERSION=2.6.6' >> ~/.bash_profile
+$ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
+```
+
+If build failed, try looking at the following links:
+* [Clean up the working Tree Error](https://stackoverflow.com/questions/26568713/inspect-or-clean-up-the-working-tree-error-when-installing-ruby-2-1-3-on-mac-os)
+* [Mac OS Big Sur ffi_prep_closure issue](https://github.com/ffi/ffi/issues/869)
+```bash
+RUBY_CFLAGS=-DUSE_FFI_CLOSURE_ALLOC rbenv install 2.6.6
+```
+
+### Path/Rbenv
 PATH should contain rbenv, and it should be the last setting in ~/.bash_profile.  [More Info](https://stackoverflow.com/questions/10940736/rbenv-not-changing-ruby-version)
 `$ env | grep PATH`
 
@@ -24,7 +43,10 @@ Add rbenv to PATH
 `export PATH="$HOME/.rbenv/bin:$PATH" `
 `eval "$(rbenv init -)" `
 
-## [Homebrew](https://docs.brew.sh/Installation)
+
+## Cloning a repo
+* If authentication fails while trying to clone a repo (on a new machine), try generating an ssh key and saving that in github settings: [Generating and SSH Key](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh)
+
 
 
 
