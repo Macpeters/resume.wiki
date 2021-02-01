@@ -48,6 +48,19 @@ Add rbenv to PATH
 * If authentication fails while trying to clone a repo (on a new machine), try generating an ssh key and saving that in github settings: [Generating and SSH Key](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh)
 
 
+## Yarn
+### Install yarn.  It can be done via npm (npm install yarn), but that was failing for me (or rather, yarn continued to be 'command not found'.  I was also getting a [timeout issue](https://github.com/yarnpkg/yarn/issues/8242) which I fixed with ```bash
+yarn config set network-timeout 300000
+```
+
+```bash
+brew install yarn
+```
+
+### Ensure yarn packages are up to date
+```bash
+yarn install --check-files
+```
 
 
 ## Config
@@ -117,29 +130,4 @@ git config --global alias.co checkout
 gem uninstall bundler
 gem install bundler --version '1.17'
 bundle _1.17_ install
-```
-
-## Troubleshooting
-
-```bash
-Webpacker configuration file not found /Users/.../appname/config/webpacker.yml. Please run rails webpacker:install Error: No such file or directory @ rb_sysopen - /Users/maryannepeters/code/clockout/config/webpacker.yml
-```
-
-Webpacker is the default javascript compiler for Rails 6.  
-1. Install yarn
-
-```bash
-brew install yarn
-```
-2. Setup PATH
-```bash
-echo 'export PATH="/usr/local/opt/icu4c/bin:$PATH"' >> ~/.zshrc
-```
-3. Setup Webpacker
-```bash
-rails webpacker:install
-```
-4. Ensure yarn packages are up to date
-```bash
-yarn install --check-files
 ```
