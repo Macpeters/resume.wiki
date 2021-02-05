@@ -31,6 +31,8 @@ $ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
 If build failed, try looking at the following links:
 * [Clean up the working Tree Error](https://stackoverflow.com/questions/26568713/inspect-or-clean-up-the-working-tree-error-when-installing-ruby-2-1-3-on-mac-os)
 * [Mac OS Big Sur ffi_prep_closure issue](https://github.com/ffi/ffi/issues/869)
+* [Include FFI in OSX](https://stackoverflow.com/questions/48308803/how-to-include-ffi-in-os-x)
+* [ctype.h missing](https://github.com/puma/puma/issues/2304)
 ```bash
 RUBY_CFLAGS=-DUSE_FFI_CLOSURE_ALLOC rbenv install 2.6.6
 ```
