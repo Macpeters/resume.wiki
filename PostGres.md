@@ -75,3 +75,7 @@ brew services start postgresql@12
 brew install postgresql
 ```
 Brew services list should show just version 12 running
+
+
+## Troubleshooting
+* [Can't find the 'libpq-fe.h header when trying to install pg gem](https://stackoverflow.com/questions/6040583/cant-find-the-libpq-fe-h-header-when-trying-to-install-pg-gem)
