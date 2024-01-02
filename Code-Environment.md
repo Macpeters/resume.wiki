@@ -70,6 +70,29 @@ yarn install --check-files
 ZSHRC
 ```
 alias be='bundle exec'
+alias clobber='be rake assets:clobber'
+alias down='./infra/qa-down'
+alias gc='bundle exec git commit -m'
+alias fetch='git fetch --all --prune'
+alias gp='bundle exec git push origin'
+alias hepers='heroku accounts:set hm-personal'
+alias hetech='heroku accounts:set hm-tech'
+alias mama='CONFIG_ASSETS_DEBUG=false bundle exec rails s -u puma -b 127.0.0.1'
+alias mamass='bundle exec rails s -u puma -b 127.0.0.1'
+alias migrate='bundle exec rake db:migrate'
+alias nv="nvm use 16.16.0"
+alias precompile='bundle exec rake assets:precompile'
+alias qa='heroku run rails c -a'
+alias reset='git reset --hard origin/main'
+alias routes='be rails routes | grep'
+alias running='lsof -i tcp:3000'
+alias runningw='lsof -i tcp:3035'
+alias sidekiq='bundle exec sidekiq -q critical,8 -q default,3 -q carrierwave -q mailer -c 5
+alias src='source ~/.zshrc'
+alias webpack='./bin/webpack-dev-server'
+alias yc='yarn codegen'
+alias yi='yarn install'
+alias zsh='code ~/.zshrc'
 ```
 
 
